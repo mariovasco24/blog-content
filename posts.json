@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "slug": "typescript-7-1-es2026-novedades",
+    "title": "TypeScript 7.1 y ES2026: Lo que Puedes Usar Hoy y lo que Debes Revisar Antes",
+    "description": "TypeScript 7.1 revisa tipos más rápido y reconoce las funciones de ES2026. Qué vale la pena usar, qué puede fallar y cómo actualizar sin sorpresas.",
+    "en": {
+      "title": "TypeScript 7.1 and ES2026: What You Can Use Today and What to Check First",
+      "description": "TypeScript 7.1 checks types faster and supports the ES2026 features. What is worth using, what can fail and how to upgrade without surprises."
+    },
+    "date": "2026-12-28",
+    "tags": ["JavaScript", "Frontend", "Herramientas", "Buenas Prácticas"],
+    "readTime": 3,
+    "image": "covers/typescript-7-1-es2026-novedades.svg",
+    "category": "Desarrollo"
+  }
+]
