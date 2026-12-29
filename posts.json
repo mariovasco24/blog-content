@@ -1,5 +1,24 @@
 [
   {
+    "slug": "nodejs-26-fallo-critico-json-parse",
+    "title": "Fallo Crítico en Node.js 26: Un JSON Malicioso Puede Tomar tu Servidor",
+    "description": "Node.js 26 corrigió una falla crítica en JSON.parse que un try/catch no detiene. Quién está afectado, qué tan grave es y qué hacer hoy.",
+    "en": {
+      "title": "Critical Flaw in Node.js 26: A Malicious JSON Can Take Over Your Server",
+      "description": "Node.js 26 fixed a critical flaw in JSON.parse that a try/catch does not stop. Who is affected, how serious it is and what to do today."
+    },
+    "date": "2026-12-29",
+    "tags": [
+      "Seguridad",
+      "JavaScript",
+      "Desarrollo",
+      "Herramientas"
+    ],
+    "readTime": 3,
+    "image": "covers/nodejs-26-fallo-critico-json-parse.svg",
+    "category": "Desarrollo"
+  },
+  {
     "slug": "rust-ventajas-ejemplo-empresas",
     "title": "Rust Explicado Sencillo: Ventajas, un Ejemplo y Quién Ya lo Usa",
     "description": "Qué hace diferente a Rust, un ejemplo corto para entenderlo, cómo lo usan Google, Cloudflare, Amazon y Discord, y cuándo no conviene.",
@@ -8,7 +27,12 @@
       "description": "What makes Rust different, a short example to understand it, how Google, Cloudflare, Amazon and Discord use it, and when it is not the right choice."
     },
     "date": "2026-12-29",
-    "tags": ["Desarrollo", "Performance", "Seguridad", "Herramientas"],
+    "tags": [
+      "Desarrollo",
+      "Performance",
+      "Seguridad",
+      "Herramientas"
+    ],
     "readTime": 4,
     "image": "covers/rust-ventajas-ejemplo-empresas.svg",
     "category": "Desarrollo"
