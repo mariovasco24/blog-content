@@ -7,7 +7,7 @@
       "title": "Rust Made Simple: Advantages, an Example and Who Already Uses It",
       "description": "What makes Rust different, a short example to understand it, how Google, Cloudflare, Amazon and Discord use it, and when it is not the right choice."
     },
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "tags": ["Desarrollo", "Performance", "Seguridad", "Herramientas"],
     "readTime": 4,
     "image": "covers/rust-ventajas-ejemplo-empresas.svg",

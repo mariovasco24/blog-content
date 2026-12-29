@@ -23,5 +23,7 @@ Entrada de `posts.json`:
 }
 ```
 
+Orden: los artículos nuevos van al principio de `posts.json`. Con la misma fecha, el primero de la lista sale primero en la web, y el primero de todos sale en grande.
+
 Categorías: Industria, Desarrollo, Carrera, Inteligencia Artificial, Herramientas.
 El lector de markdown de la web es sencillo: evitar bloques de código de varias líneas, tablas y listas anidadas.
