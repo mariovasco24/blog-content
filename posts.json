@@ -1,5 +1,62 @@
 [
   {
+    "slug": "nodejs-26-fallo-critico-json-parse",
+    "title": "Fallo Crítico en Node.js 26: Un JSON Malicioso Puede Tomar tu Servidor",
+    "description": "Node.js 26 corrigió una falla crítica en JSON.parse que un try/catch no detiene. Quién está afectado, qué tan grave es y qué hacer hoy.",
+    "en": {
+      "title": "Critical Flaw in Node.js 26: A Malicious JSON Can Take Over Your Server",
+      "description": "Node.js 26 fixed a critical flaw in JSON.parse that a try/catch does not stop. Who is affected, how serious it is and what to do today."
+    },
+    "date": "2026-12-29",
+    "tags": [
+      "Seguridad",
+      "JavaScript",
+      "Desarrollo",
+      "Herramientas"
+    ],
+    "readTime": 3,
+    "image": "covers/nodejs-26-fallo-critico-json-parse.svg",
+    "category": "Desarrollo"
+  },
+  {
+    "slug": "microsoft-fotos-agentes-ia-lecciones",
+    "title": "Microsoft Rehízo la App Fotos con Agentes de IA: 5 Lecciones para tu Equipo",
+    "description": "1.021 commits en cinco semanas y ocho meses hasta los usuarios. Lo que aprendió el equipo de Fotos de Windows y cómo aplicarlo en pequeño.",
+    "en": {
+      "title": "Microsoft Rebuilt the Photos App with AI Agents: 5 Lessons for Your Team",
+      "description": "1,021 commits in five weeks and eight months to reach users. What the Windows Photos team learned and how to apply it on a small scale."
+    },
+    "date": "2026-12-29",
+    "tags": [
+      "IA",
+      "Desarrollo",
+      "Buenas Prácticas",
+      "Análisis"
+    ],
+    "readTime": 3,
+    "image": "covers/microsoft-fotos-agentes-ia-lecciones.svg",
+    "category": "Inteligencia Artificial"
+  },
+  {
+    "slug": "bots-60-por-ciento-trafico-web",
+    "title": "El 60% del Tráfico HTML Viene de Bots: Qué Cambia para tu Sitio Web",
+    "description": "Los bots ya piden más páginas que las personas en la red de Cloudflare. Qué significa ese dato y cinco cosas que puedes hacer en tu sitio.",
+    "en": {
+      "title": "60% of HTML Traffic Comes from Bots: What Changes for Your Website",
+      "description": "Bots now request more pages than people on the Cloudflare network. What that figure means and five things you can do on your site."
+    },
+    "date": "2026-12-29",
+    "tags": [
+      "Industria",
+      "Análisis",
+      "Frontend",
+      "IA"
+    ],
+    "readTime": 3,
+    "image": "covers/bots-60-por-ciento-trafico-web.svg",
+    "category": "Industria"
+  },
+  {
     "slug": "rust-ventajas-ejemplo-empresas",
     "title": "Rust Explicado Sencillo: Ventajas, un Ejemplo y Quién Ya lo Usa",
     "description": "Qué hace diferente a Rust, un ejemplo corto para entenderlo, cómo lo usan Google, Cloudflare, Amazon y Discord, y cuándo no conviene.",
@@ -8,7 +65,12 @@
       "description": "What makes Rust different, a short example to understand it, how Google, Cloudflare, Amazon and Discord use it, and when it is not the right choice."
     },
     "date": "2026-12-29",
-    "tags": ["Desarrollo", "Performance", "Seguridad", "Herramientas"],
+    "tags": [
+      "Desarrollo",
+      "Performance",
+      "Seguridad",
+      "Herramientas"
+    ],
     "readTime": 4,
     "image": "covers/rust-ventajas-ejemplo-empresas.svg",
     "category": "Desarrollo"
