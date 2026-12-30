@@ -1,5 +1,61 @@
 [
   {
+    "slug": "css-random-ejemplo-sencillo",
+    "title": "CSS Ya Tiene random(): Valores al Azar sin JavaScript",
+    "description": "La función random() ya funciona en Chrome, Edge, Firefox y Safari. Cómo usarla con un ejemplo sencillo, qué confunde y cuándo evitarla.",
+    "en": {
+      "title": "CSS Now Has random(): Random Values without JavaScript",
+      "description": "The random() function now works in Chrome, Edge, Firefox and Safari. How to use it with a simple example, what is confusing and when to avoid it."
+    },
+    "date": "2026-12-30",
+    "tags": [
+      "Frontend",
+      "Desarrollo",
+      "Tips"
+    ],
+    "readTime": 3,
+    "image": "covers/css-random-ejemplo-sencillo.svg",
+    "category": "Desarrollo"
+  },
+  {
+    "slug": "ansible-galaxy-ataque-dependencias",
+    "title": "Ansible Galaxy Fuera de Línea tras un Ataque: Qué Revisar en tus Dependencias",
+    "description": "Qué se sabe del ataque a Ansible Galaxy, qué revisar si lo usas y cómo proteger tu proyecto aunque dependas de npm o PyPI.",
+    "en": {
+      "title": "Ansible Galaxy Offline after an Attack: What to Check in Your Dependencies",
+      "description": "What is known about the Ansible Galaxy attack, what to check if you use it and how to protect your project even if you rely on npm or PyPI."
+    },
+    "date": "2026-12-30",
+    "tags": [
+      "Seguridad",
+      "Código Abierto",
+      "Herramientas",
+      "Buenas Prácticas"
+    ],
+    "readTime": 3,
+    "image": "covers/ansible-galaxy-ataque-dependencias.svg",
+    "category": "Herramientas"
+  },
+  {
+    "slug": "instrucciones-agentes-ia-calidad-codigo",
+    "title": "Mejores Instrucciones Hacen que la IA Acierte Más, pero No que Escriba Mejor Código",
+    "description": "Un estudio midió cuánto ayuda explicarle mejor las tareas a un agente: 24,6 puntos más de aciertos y solo 2,3 de calidad. Cómo aplicarlo.",
+    "en": {
+      "title": "Better Instructions Make AI Right More Often, but Do Not Make It Write Better Code",
+      "description": "A study measured how much it helps to explain tasks better to an agent: 24.6 more points of correctness and only 2.3 of quality. How to apply it."
+    },
+    "date": "2026-12-30",
+    "tags": [
+      "IA",
+      "Productividad",
+      "Buenas Prácticas",
+      "Análisis"
+    ],
+    "readTime": 3,
+    "image": "covers/instrucciones-agentes-ia-calidad-codigo.svg",
+    "category": "Inteligencia Artificial"
+  },
+  {
     "slug": "nodejs-26-fallo-critico-json-parse",
     "title": "Fallo Crítico en Node.js 26: Un JSON Malicioso Puede Tomar tu Servidor",
     "description": "Node.js 26 corrigió una falla crítica en JSON.parse que un try/catch no detiene. Quién está afectado, qué tan grave es y qué hacer hoy.",
