@@ -1,5 +1,60 @@
 [
   {
+    "slug": "fin-de-soporte-2027-calendario",
+    "title": "Fin de Soporte en 2027: Qué Debes Actualizar y Cuándo",
+    "description": "Calendario de 2027 con las fechas de Node.js, Python, PHP, PostgreSQL, Windows Server y AWS Lambda, y un plan sencillo para llegar a tiempo.",
+    "en": {
+      "title": "End of Support in 2027: What to Update and When",
+      "description": "A 2027 calendar with dates for Node.js, Python, PHP, PostgreSQL, Windows Server and AWS Lambda, plus a simple plan to be on time."
+    },
+    "date": "2026-12-31",
+    "tags": [
+      "Desarrollo",
+      "Buenas Prácticas",
+      "Seguridad"
+    ],
+    "readTime": 3,
+    "image": "covers/fin-de-soporte-2027-calendario.svg",
+    "category": "Desarrollo"
+  },
+  {
+    "slug": "md5-sha1-colision-simultanea",
+    "title": "MD5 y SHA-1 Juntos Tampoco Son Seguros: Qué Usar en su Lugar",
+    "description": "Un investigador logró dos archivos distintos con el mismo MD5 y el mismo SHA-1. Qué significa, qué no y cómo pasar a SHA-256.",
+    "en": {
+      "title": "MD5 and SHA-1 Together Are Not Safe Either: What to Use Instead",
+      "description": "A researcher produced two different files with the same MD5 and the same SHA-1. What it means, what it does not and how to move to SHA-256."
+    },
+    "date": "2026-12-31",
+    "tags": [
+      "Seguridad",
+      "Buenas Prácticas",
+      "Desarrollo"
+    ],
+    "readTime": 3,
+    "image": "covers/md5-sha1-colision-simultanea.svg",
+    "category": "Industria"
+  },
+  {
+    "slug": "webassembly-windows-31-navegador",
+    "title": "Windows 3.1 en el Navegador: Qué Es WebAssembly y Cuándo Usarlo",
+    "description": "Qué es WebAssembly, sus ventajas, un ejemplo sencillo, qué empresas ya lo usan y cuándo es mejor quedarse con JavaScript.",
+    "en": {
+      "title": "Windows 3.1 in the Browser: What WebAssembly Is and When to Use It",
+      "description": "What WebAssembly is, its advantages, a simple example, which companies already use it and when it is better to stay with JavaScript."
+    },
+    "date": "2026-12-31",
+    "tags": [
+      "Frontend",
+      "Performance",
+      "JavaScript",
+      "Desarrollo"
+    ],
+    "readTime": 4,
+    "image": "covers/webassembly-windows-31-navegador.svg",
+    "category": "Desarrollo"
+  },
+  {
     "slug": "nodejs-26-fallo-critico-json-parse",
     "title": "Fallo Crítico en Node.js 26: Un JSON Malicioso Puede Tomar tu Servidor",
     "description": "Node.js 26 corrigió una falla crítica en JSON.parse que un try/catch no detiene. Quién está afectado, qué tan grave es y qué hacer hoy.",
