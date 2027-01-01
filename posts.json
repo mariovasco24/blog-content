@@ -1,5 +1,60 @@
 [
   {
+    "slug": "confusedtcp-linux-servidores-que-hacer",
+    "title": "ConfusedTCP: La Falla de Linux que Puede Tumbar tu Servidor",
+    "description": "Una falla del kernel permite hacer caer servidores Linux de forma remota. A quién afecta, qué versiones la corrigen y qué hacer hoy.",
+    "en": {
+      "title": "ConfusedTCP: The Linux Flaw That Can Take Down Your Server",
+      "description": "A kernel flaw allows Linux servers to be crashed remotely. Who is affected, which versions fix it and what to do today."
+    },
+    "date": "2027-01-01",
+    "tags": [
+      "Seguridad",
+      "Industria",
+      "Buenas Prácticas"
+    ],
+    "readTime": 4,
+    "image": "covers/confusedtcp-linux-servidores-que-hacer.svg",
+    "category": "Industria"
+  },
+  {
+    "slug": "ia-errores-pasados-reglas-automaticas",
+    "title": "Convierte tus Errores Pasados en Reglas Automáticas con Ayuda de la IA",
+    "description": "El creador de Claude Code usó la IA para escribir reglas que evitan errores ya vistos. Qué logró, un ejemplo con ESLint y cómo probarlo.",
+    "en": {
+      "title": "Turn Your Past Bugs into Automatic Rules with Help from AI",
+      "description": "The creator of Claude Code used AI to write rules that prevent bugs already seen. What he achieved, an ESLint example and how to try it."
+    },
+    "date": "2027-01-01",
+    "tags": [
+      "IA",
+      "Buenas Prácticas",
+      "Herramientas",
+      "Productividad"
+    ],
+    "readTime": 4,
+    "image": "covers/ia-errores-pasados-reglas-automaticas.svg",
+    "category": "Inteligencia Artificial"
+  },
+  {
+    "slug": "css-playing-paused-video-sin-javascript",
+    "title": "CSS Ya Sabe si un Video Está Sonando: :playing y :paused sin JavaScript",
+    "description": "Los nuevos selectores de audio y video ya funcionan en los navegadores principales. Ventajas, un ejemplo sencillo y cuándo no alcanzan.",
+    "en": {
+      "title": "CSS Now Knows When a Video Is Playing: :playing and :paused without JavaScript",
+      "description": "The new audio and video selectors now work in the main browsers. Advantages, a simple example and when they are not enough."
+    },
+    "date": "2027-01-01",
+    "tags": [
+      "Frontend",
+      "Desarrollo",
+      "Tips"
+    ],
+    "readTime": 3,
+    "image": "covers/css-playing-paused-video-sin-javascript.svg",
+    "category": "Desarrollo"
+  },
+  {
     "slug": "nodejs-26-fallo-critico-json-parse",
     "title": "Fallo Crítico en Node.js 26: Un JSON Malicioso Puede Tomar tu Servidor",
     "description": "Node.js 26 corrigió una falla crítica en JSON.parse que un try/catch no detiene. Quién está afectado, qué tan grave es y qué hacer hoy.",
